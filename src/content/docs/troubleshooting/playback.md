@@ -11,7 +11,7 @@ description: 卡顿与缓冲、无法播放，以及缺集、字幕、海报等�
 
 ## 一直加载或无法播放
 
-1. 确认订阅没有到期，本期[流量](/start/plans/#when-traffic-runs-out)没有用完。
+1. 确认订阅没有到期；使用大陆线路时，确认本期[优化流量](/start/plans/#when-traffic-runs-out)没有用完。
 2. 换一条线路再试。
 3. **只有某一部无法播放**，其他正常：可能是这部影片的文件有问题，请[反馈片源问题](/panel/feedback/#report-a-problem)。
 4. **所有影片都无法播放**，而此前一直正常：服务器可能正在维护或更新，请查看控制台顶部的通知或 [Telegram 通知频道](https://t.me/Lumen_Media)，稍后再试。
