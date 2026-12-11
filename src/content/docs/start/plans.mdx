@@ -3,7 +3,7 @@ title: 套餐、线路与流量
 description: 各套餐可用的线路、如何选择最适合您网络的线路，以及流量的计算方式。
 ---
 
-import { Steps } from '@astrojs/starlight/components';
+import { Aside, Steps } from '@astrojs/starlight/components';
 
 各套餐的片库完全相同，区别在于**可用的线路**和**每月的流量额度**。价格与剩余名额以[官网](https://www.lumen.ax/#plans)和控制台[服务订阅](https://www.lumen.ax/dashboard/subscription)为准。
 
@@ -41,6 +41,12 @@ import { Steps } from '@astrojs/starlight/components';
 
 流量统计的是您**播放和下载时实际传输的数据量**，浏览海报和片库几乎不消耗流量。当前用量显示在控制台首页的「流量信息」中。
 
+<Aside type="tip" title="2026 年 12 月起，正常播放不再受流量限制">
+	- **Lite**：播放不再计入流量。
+	- **Standard 与 Premium**：国际线路的流量倍率调整为 **×0**，通过国际线路播放不计入流量。
+	- 下载到本地的流量会动态监控，以杜绝滥用；正常播放不受影响。
+</Aside>
+
 ### 计算周期
 
 - 每个周期为一个月，从订阅生效时起算，每个周期有一份流量额度。
@@ -54,6 +60,7 @@ import { Steps } from '@astrojs/starlight/components';
 
 | 标签 | 计入方式 | 示例 |
 | --- | --- | --- |
+| **流量 ×0** | 不计入 | 观看 10 GB，计 0 GB |
 | **流量 ×0.5**（绿色） | 按一半计入 | 观看 10 GB，计 5 GB |
 | 无标签 | 按实际计入 | 观看 10 GB，计 10 GB |
 | **流量 ×1.5**（橙色） | 按 1.5 倍计入 | 观看 10 GB，计 15 GB |
